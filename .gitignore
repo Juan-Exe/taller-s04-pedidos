@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+
+.ipynb_checkpoints/
+
+venv/
+.venv/
+
+.vscode/
+.spyproject/
+.DS_Store
