@@ -52,14 +52,15 @@ se movió, lo que confirma que era robusta desde el principio.
 
 ## Estructura
 
-├── Taller_S04_Colab.ipynb Análisis, hallazgos y 8 reglas de limpieza
-├── main.py API FastAPI
-├── requirements.txt Dependencias
-├── resumen.json Métricas de los datos tratados
+```
+├── Taller_S04_Colab.ipynb      Análisis, hallazgos y 8 reglas de limpieza
+├── main.py                     API FastAPI
+├── requirements.txt            Dependencias
+├── resumen.json                Métricas de los datos tratados
 └── datos/
-├── pedidos_sucio.csv Fuente original (no se edita)
-└── pedidos_limpios.csv Resultado del tratamiento
-
+    ├── pedidos_sucio.csv       Fuente original (no se edita)
+    └── pedidos_limpios.csv     Resultado del tratamiento
+```
 
 ## API
 
